@@ -1,0 +1,43 @@
+name: Part request
+description: Something you need isn't in the catalogue.
+labels: ["part request"]
+body:
+  - type: input
+    id: part
+    attributes:
+      label: Which part?
+      description: Make and model, or a link to the product page.
+      placeholder: LG C3 65-inch TV
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Where would you look for it?
+      options:
+        - Rooms & openings
+        - Furniture
+        - Lighting
+        - Mains & sockets
+        - Finish & decor
+        - Screens & projection
+        - Seating & theatre
+        - Speakers & audio
+        - Computers & consoles
+        - Input & peripherals
+        - Network
+        - Framing, sheet & fasteners
+        - Motion
+        - Test & measurement
+        - Soldering & fabrication
+        - Electronics
+        - Not sure
+  - type: input
+    id: size
+    attributes:
+      label: Size, if you know it
+      placeholder: W × H × D in mm
+  - type: textarea
+    id: use
+    attributes:
+      label: What are you planning with it?
