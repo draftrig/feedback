@@ -1,0 +1,30 @@
+name: Bug report
+description: Something in Draftrig doesn't work the way it should.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What were you doing, and what went wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      description: The steps, starting from opening the editor.
+      placeholder: |
+        1. Start a blank build
+        2. Add a desk and a monitor
+        3. The monitor drops through the desk
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome on a Windows laptop
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshots or a project file
+      description: Drag images in here. To attach a .draftrig project, zip it first.
