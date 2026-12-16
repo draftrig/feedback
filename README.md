@@ -1,9 +1,9 @@
 # Draftrig feedback
 
-Bug reports, part requests and ideas for [Draftrig](https://draftrig.com), the 3D planner for rooms, setups and builds.
+Bug reports, part requests and ideas for [Draftrig](https://draftrig.com), the CAD program you talk to.
 
 - **Something doesn't work:** [report a bug](https://github.com/draftrig/feedback/issues/new?template=bug.yml)
-- **A part you need is missing from the catalogue:** [request a part](https://github.com/draftrig/feedback/issues/new?template=part.yml)
+- **A part you need is missing from the machine builder:** [request a part](https://github.com/draftrig/feedback/issues/new?template=part.yml)
 - **Anything else you'd change:** [suggest an idea](https://github.com/draftrig/feedback/issues/new?template=idea.yml)
 
 Check the [open issues](https://github.com/draftrig/feedback/issues) first. If yours is already there, give it a 👍 so we can see how many people it affects.

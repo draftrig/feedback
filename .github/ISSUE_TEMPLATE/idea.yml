@@ -12,4 +12,4 @@ body:
     id: why
     attributes:
       label: What are you trying to do?
-      description: The room or build you're planning helps us get it right.
+      description: The part or machine you're working on helps us get it right.

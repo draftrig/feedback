@@ -1,5 +1,5 @@
 name: Part request
-description: Something you need isn't in the catalogue.
+description: Something you need isn't in the machine builder's catalogue.
 labels: ["part request"]
 body:
   - type: input
@@ -7,7 +7,7 @@ body:
     attributes:
       label: Which part?
       description: Make and model, or a link to the product page.
-      placeholder: LG C3 65-inch TV
+      placeholder: Mean Well LRS-350-24 power supply
     validations:
       required: true
   - type: dropdown
@@ -40,4 +40,4 @@ body:
   - type: textarea
     id: use
     attributes:
-      label: What are you planning with it?
+      label: What are you building with it?

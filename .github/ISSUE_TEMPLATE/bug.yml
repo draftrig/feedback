@@ -13,11 +13,11 @@ body:
     id: steps
     attributes:
       label: How can we make it happen?
-      description: The steps, starting from opening the editor.
+      description: The steps, starting from a new drawing or build.
       placeholder: |
-        1. Start a blank build
-        2. Add a desk and a monitor
-        3. The monitor drops through the desk
+        1. Start a new drawing
+        2. Draw a 100 x 60 rectangle and fillet the corners at 8
+        3. The fillets go to the outside of the corners
   - type: input
     id: browser
     attributes:
@@ -27,4 +27,4 @@ body:
     id: files
     attributes:
       label: Screenshots or a project file
-      description: Drag images in here. To attach a .draftrig project, zip it first.
+      description: Drag images in here. To attach a drawing or a project file, zip it first.
